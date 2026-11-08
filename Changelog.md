@@ -19,7 +19,7 @@
 
 ### Fixes
 - Spirit villagers could be picked up and sometimes duplicated with Easy Villagers (Forbidden magic)
-- Not consuming Mutandis in off-hand
+- Not consuming [Mutandis](Items/Resources/Mutandis.md) in off-hand
 - Being able to close the tarot screen to avoid unwanted tarots mid-draw
 - Death's healthbar doesn't go away after he is killed
 - Rituals not completing and leaving the golden chalk stuck
@@ -332,7 +332,7 @@
 - NeoVitae compat: Added empowered bloodstone pendant allowing replenishing one's blood from Anima
 - Icy slippers
 - More book entries
-- Blacklist config for mutandis
+- Blacklist config for [Mutandis](Items/Resources/Mutandis.md)
 
 ### Changes
 
