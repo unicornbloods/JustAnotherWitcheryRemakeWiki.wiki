@@ -1,5 +1,5 @@
 
-This item is used to mutate plants into other, random plants. This is the only way to obtain certain Witchery plants, like Rowan Saplings, Alder Saplings, and Hawthorn Saplings.
+This item is used to mutate plants into other, random plants. This is the only way to obtain certain Witchery plants, like [Rowan Saplings](/World/Plants/Trees/Rowan%20Sapling.md), Alder Saplings, and Hawthorn Saplings.
 
 Mutandis can be upgraded into [Mutandis Extremis](Mutandis%20Extremis.md).
 ### Book Entry
